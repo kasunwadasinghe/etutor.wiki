@@ -1,8 +1,8 @@
 # Welcome to the Etutor System
 
-The eTutor system is a web-based secure role-based system for eTutoring which is to be used in a large university. This system allows the student and the tutors interact with the learning processes although they are in a distance very successfully which also allows the tutors to closely monitor and communicate with their students while providing all the study materials online. We have followed the Agile Scrum methodology to develop the system which will be discussed on the next point.
+The eTutor system is a web-based secure role-based system for eTutoring which is to be used in a large university. This system allows the student and the tutors to interact with the learning processes although they are in a distance very successfully which also allows the tutors to closely monitor and communicate with their students while providing all the study materials online. We have followed the Agile Scrum methodology to develop the system which will be discussed on the next point.
 
-The system carried a variety of feature included in order to satisfy the above need of the end users. To bring out the same, I had to jot down a series of requirements and to prioritize them according to the relative importance in order to make my team work on the project more effectively and at ease to bring out the best outcome. As aforementioned, below are the functions the system offers the end users in essence,
+The system carried a variety of features included in order to satisfy the above need of the end-users. To bring out the same, I had to jot down a series of requirements and to prioritize them according to the relative importance in order to make my teamwork on the project more effective and at ease to bring out the best outcome. As aforementioned, below are the functions the system offers the end-users in essence,
 
 * The system is comprised of three main roles which are “The Student”, “The Tutor” and the “The Administrative” User and tasks and functions allocated to each role.
 
@@ -14,6 +14,6 @@ The system carried a variety of feature included in order to satisfy the above n
 
 * The Students and tutors can refer to their summarized interaction with their respective allocated users through a Dashboard that varied according to the user role while the admin role will be allowed to check other users’ dashboards.
 
-* The system could be accessed from all devices including Mobile phones, Tablets and Desktops.
+* The system could be accessed from all devices including Mobile phones, Tablets, and Desktops.
 
-The Ultimate product and the functionality of the same through a screen cast could be examined through the following URLs respectively.
+The Ultimate product and the functionality of the same through a screencast could be examined through the following URLs respectively.
